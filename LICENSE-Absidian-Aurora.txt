@@ -1,0 +1,28 @@
+Absidian Aurora License 1.0
+
+Copyright (c) 2026 Stervakim and the respective Absidian Aurora contributors.
+
+Scope
+This license applies only to original, independently authored material whose
+copyright holder expressly designates it as licensed under this license in a
+file header or an accompanying notice. It does not apply to third-party
+material, inherited or derived GPL-covered code, or a combined work governed
+by another license. Those works remain governed by their applicable licenses
+and notices. This license grants no rights in third-party material.
+
+Permission
+Any person obtaining a copy of the covered material may use, copy, reproduce,
+modify, merge, publish, distribute, sublicense, and sell copies for any
+purpose, including commercial purposes, provided that the foregoing copyright
+notice, this permission notice and disclaimer, and applicable author
+attribution notices are retained in all copies or substantial portions of the
+covered material. This license grants no permission to imply endorsement or
+to use trademarks.
+
+Disclaimer
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM OR IN
+CONNECTION WITH THE MATERIAL OR ITS USE.
