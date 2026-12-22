@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="244" viewBox="0 0 1080 244" role="img" aria-label="Absidian Aurora 0.2.8">
+<defs>
+<linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#211832"/><stop offset=".48" stop-color="#100e19"/><stop offset="1" stop-color="#251426"/></linearGradient>
+<linearGradient id="aurora"><stop stop-color="#bc9aff"/><stop offset=".36" stop-color="#ed9aff"/><stop offset=".67" stop-color="#ff95b7"/><stop offset="1" stop-color="#ffc17f"/></linearGradient>
+<clipPath id="card"><rect width="1080" height="244" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1080" height="244" fill="url(#sky)"/>
+<g fill="none" stroke="url(#aurora)" opacity=".32"><path d="M555 285 Q790 205 875 250 T1170 -90"/><path d="M555 288 Q790 197 875 247 T1170 -83"/><path d="M555 291 Q790 189 875 244 T1170 -76"/><path d="M555 294 Q790 181 875 241 T1170 -69"/><path d="M555 297 Q790 173 875 238 T1170 -62"/><path d="M555 300 Q790 165 875 235 T1170 -55"/><path d="M555 303 Q790 157 875 232 T1170 -48"/><path d="M555 306 Q790 149 875 229 T1170 -41"/><path d="M555 309 Q790 141 875 226 T1170 -34"/><path d="M555 312 Q790 133 875 223 T1170 -27"/><path d="M555 315 Q790 125 875 220 T1170 -20"/><path d="M555 318 Q790 117 875 217 T1170 -13"/><path d="M555 321 Q790 109 875 214 T1170 -6"/><path d="M555 324 Q790 101 875 211 T1170 1"/><path d="M555 327 Q790 93 875 208 T1170 8"/><path d="M555 330 Q790 85 875 205 T1170 15"/><path d="M555 333 Q790 77 875 202 T1170 22"/><path d="M555 336 Q790 69 875 199 T1170 29"/><path d="M555 339 Q790 61 875 196 T1170 36"/><path d="M555 342 Q790 53 875 193 T1170 43"/><path d="M555 345 Q790 45 875 190 T1170 50"/><path d="M555 348 Q790 37 875 187 T1170 57"/><path d="M555 351 Q790 29 875 184 T1170 64"/><path d="M555 354 Q790 21 875 181 T1170 71"/><path d="M555 357 Q790 13 875 178 T1170 78"/><path d="M555 360 Q790 5 875 175 T1170 85"/></g>
+<g transform="translate(40 25) scale(.75)">
+<defs>
+ <linearGradient id="rim" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#fff5ee"/><stop offset=".46" stop-color="#ffaccf"/><stop offset="1" stop-color="#9066ff"/></linearGradient>
+ <linearGradient id="night" x2=".3" y2="1"><stop stop-color="#402176"/><stop offset=".6" stop-color="#1b103e"/><stop offset="1" stop-color="#090724"/></linearGradient>
+ <linearGradient id="dusk" x1=".36" y1="0" x2=".58" y2="1"><stop stop-color="#ffe89e"/><stop offset=".36" stop-color="#ffae62"/><stop offset=".62" stop-color="#fe438a"/><stop offset=".8" stop-color="#c233eb"/><stop offset="1" stop-color="#6835f2"/></linearGradient>
+ <linearGradient id="iris" x1=".2" y1="0" x2=".85" y2=".95"><stop stop-color="#ffc0f2"/><stop offset=".35" stop-color="#cf6eff"/><stop offset=".72" stop-color="#8641fa"/><stop offset="1" stop-color="#4420bd"/></linearGradient>
+ <linearGradient id="mist" x1="0" y1=".3" x2="1" y2=".4"><stop stop-color="#a27cff"/><stop offset=".62" stop-color="#ffe5ff"/><stop offset="1" stop-color="#ffa5aa"/></linearGradient>
+ <path id="gem" d="M22 78 90 14Q96 8 106 8H161Q170 8 177 15L232 74Q239 81 238 92L223 187Q222 196 213 201L134 246Q126 250 117 246L39 209Q29 204 28 194L16 94Q15 85 22 78Z"/>
+ <clipPath id="cut"><use href="#gem"/></clipPath>
+</defs>
+<use href="#gem" fill="url(#night)" stroke="#100827" stroke-width="11"/>
+<g clip-path="url(#cut)">
+ <path d="M12 91 97 5 64 77Z" fill="#7953d1"/><path d="M12 91 64 77 28 195Z" fill="#472497"/>
+ <path d="M97 5 64 77 145 6Z" fill="#5430a3"/>
+ <path d="M166 5 192 73 238 91Z" fill="#f973aa" opacity=".8"/>
+ <path d="M192 73 238 91 224 193Z" fill="#a63b85"/>
+ <path d="M32 205 127 220 124 250Z" fill="#4a2699"/><path d="M124 250 127 220 218 198Z" fill="#2a1869"/>
+ <path d="M38 205 121 173 213 199 127 220Z" fill="#30185d"/>
+</g>
+<use href="#gem" fill="none" stroke="url(#rim)" stroke-width="5"/>
+<path d="M36 193 111 42 150 34 220 190 166 199 151 163 103 163 85 202Z" fill="#160d33" stroke="#130b2e" stroke-width="12" stroke-linejoin="round"/>
+<path d="M36 193 111 42 150 34 220 190 166 199 151 163 103 163 85 202Z" fill="url(#dusk)" stroke="url(#rim)" stroke-width="4" stroke-linejoin="round"/>
+<path d="m36 193 75-151 39-8-44 67Z" fill="url(#iris)"/>
+<path d="m36 193 70-92-21 101Z" fill="#7e39f4"/>
+<path d="m85 202 21-101 44-67-23 61Z" fill="#ecb7ff"/>
+<path d="M127 86 104 143H151Z" fill="#21103e"/>
+<path d="M127 86 104 143 135 118Z" fill="#130b2c"/>
+<path d="M98 151 110 142 170 139 155 148Z" fill="url(#mist)"/>
+<path d="M168 142 197 143M172 154 202 156M177 167 208 169M182 180 213 182" fill="none" stroke="#361050" stroke-width="4"/>
+<path d="M181 156Q183 111 160 85Q191 108 189 156Z" fill="#251039"/>
+<path transform="translate(17 9) scale(.9)" d="M162 85Q146 76 132 94Q134 78 150 78Q138 69 127 75Q141 60 160 76Q151 55 140 53Q161 52 166 76Q177 53 198 65Q181 65 173 78Q197 69 206 93Q191 82 175 85Q195 91 191 111Q184 96 165 88Q153 96 155 112Q144 95 162 85Z" fill="#251039"/>
+<path d="m76 53 3 12 12 3-12 3-3 12-3-12-12-3 12-3Z" fill="#fff9f9"/>
+<path d="m118 206 10-10 10 10-10 10Z" fill="#fbccff"/>
+
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="260" y="130" fill="#faf6ff" font-weight="700" font-size="94" letter-spacing="-4">Absidian</text>
+<text x="269" y="183" fill="url(#aurora)" font-size="27" font-weight="700" letter-spacing="21">AURORA</text>
+<text x="1008" y="112" fill="#fff3ef" font-size="56" font-weight="700" text-anchor="end">0.2.8</text>
+<text x="1008" y="156" fill="#e1cde9" font-size="20" letter-spacing="2" text-anchor="end">WINDOWS x64 · DX12</text>
+</g></g></svg>
