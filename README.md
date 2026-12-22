@@ -2,7 +2,7 @@
 
 **Русский** · [English](README.en.md) · [Поддержать проект](https://app.lava.top/absidian)
 
-![Absidian Aurora 0.2.8 · Windows x64 · DX12](aurora.svg)
+![Absidian Aurora · Windows x64 · DX12](aurora.svg)
 
 # Absidian
 

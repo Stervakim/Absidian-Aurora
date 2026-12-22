@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="244" viewBox="0 0 1080 244" role="img" aria-label="Absidian Aurora 0.2.8">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="244" viewBox="0 0 1080 244" role="img" aria-label="Absidian Aurora">
 <defs>
 <linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#211832"/><stop offset=".48" stop-color="#100e19"/><stop offset="1" stop-color="#251426"/></linearGradient>
 <linearGradient id="aurora"><stop stop-color="#bc9aff"/><stop offset=".36" stop-color="#ed9aff"/><stop offset=".67" stop-color="#ff95b7"/><stop offset="1" stop-color="#ffc17f"/></linearGradient>
@@ -45,6 +45,6 @@
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="260" y="130" fill="#faf6ff" font-weight="700" font-size="94" letter-spacing="-4">Absidian</text>
 <text x="269" y="183" fill="url(#aurora)" font-size="27" font-weight="700" letter-spacing="21">AURORA</text>
-<text x="1008" y="112" fill="#fff3ef" font-size="56" font-weight="700" text-anchor="end">0.2.8</text>
-<text x="1008" y="156" fill="#e1cde9" font-size="20" letter-spacing="2" text-anchor="end">WINDOWS x64 · DX12</text>
+<text x="1008" y="112" fill="#fff3ef" font-size="56" font-weight="700" text-anchor="end">DX12</text>
+<text x="1008" y="156" fill="#e1cde9" font-size="20" letter-spacing="2" text-anchor="end">WINDOWS x64</text>
 </g></g></svg>
