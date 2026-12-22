@@ -1,8 +1,8 @@
+![Absidian Aurora · Windows x64 · DX12](aurora.svg)
+
 [![Поддержать Absidian через Lava](support.svg)](https://app.lava.top/absidian)
 
 **Русский** · [English](README.en.md) · [Поддержать проект](https://app.lava.top/absidian)
-
-![Absidian Aurora · Windows x64 · DX12](aurora.svg)
 
 [![Absidian](https://doesleonidaboot.com/badge/absidian.svg)](https://doesleonidaboot.com/project/absidian)
 
