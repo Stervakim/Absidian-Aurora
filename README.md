@@ -4,6 +4,8 @@
 
 ![Absidian Aurora · Windows x64 · DX12](aurora.svg)
 
+[![Absidian](https://doesleonidaboot.com/badge/absidian.svg)](https://doesleonidaboot.com/project/absidian)
+
 # Absidian
 
 Absidian — экспериментальная прослойка между API Xbox и Windows x64. Она переводит графические команды в DirectX 12. В лаунчере **Aurora** можно выбрать ядро, настроить графику и указать папки кэшей.
