@@ -42,3 +42,8 @@ The standard core reuses command preparation buffers, reduces redundant worker w
 3. Record mean base FPS, slow frame times and video memory use. Include the driver and build versions.
 
 Our target is a steady **30 base FPS**. Performance varies with hardware, settings and scene.
+
+
+## License
+
+The [Absidian Aurora License 1.0](LICENSE-Absidian-Aurora.txt) permits use, modification, and redistribution of independently authored material, including for commercial purposes, with attribution and notices preserved. It applies only to material its copyright holder expressly designates under this license. Third-party components and GPL-covered code retain their own licenses and notices.
