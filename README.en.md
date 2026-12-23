@@ -10,7 +10,7 @@
 
 Absidian is an experimental compatibility layer between Xbox APIs and Windows x64. It translates graphics commands into DirectX 12. Use the **Aurora** launcher to select a core, adjust graphics settings and choose cache folders.
 
-The current version is **0.3.1**. [Download the Windows x64 release](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.1). This repository does not contain the engine source code.
+The current version is **0.3.3**. [Download the Windows x64 release](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3). This repository does not contain the engine source code.
 
 ## Choosing a core
 
@@ -22,9 +22,9 @@ The current version is **0.3.1**. [Download the Windows x64 release](https://git
 > [!WARNING]
 > In Aura, fullscreen HDR can look dim after Alt+Enter. Try windowed mode. Reflections can show artifacts near the edges of the screen.
 
-## Version 0.3.1
+## Version 0.3.3
 
-[Release page for v0.3.1](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.1)
+[Release page for v0.3.3](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3)
 
 ## Aurora and keyboard shortcuts
 
