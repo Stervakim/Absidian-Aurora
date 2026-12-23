@@ -1,6 +1,7 @@
 ![Absidian Aurora · Windows x64 · DX12](aurora.svg)
 
-> **[Основной репозиторий Absidian ↗](https://38.180.3.241/tienne001/Absidian)** · Исходный код и новые релизы на Gitea.
+> **[Absidian переехал на Gitea ↗](https://38.180.3.241/tienne001/Absidian)**
+> Все новые версии и обновления Absidian теперь публикуются там.
 
 [![Поддержать Absidian через Lava](support.svg)](https://app.lava.top/absidian)
 
