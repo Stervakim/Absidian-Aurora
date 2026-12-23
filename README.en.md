@@ -12,6 +12,9 @@ Absidian is an experimental compatibility layer between Xbox APIs and Windows x6
 
 The current version is **0.3.3**. [Download the Windows x64 release](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3). This repository does not contain the engine source code.
 
+> [!IMPORTANT]
+> **Texture Cache V2 in 0.3.3:** let the cache warm up until its counter reaches at least **1,000**. Until then, visual artifacts may appear, particularly on roads and while the world is streaming in.
+
 ## Choosing a core
 
 | Core | When to use it | What to expect |
