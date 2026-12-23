@@ -1,7 +1,7 @@
 ![Absidian Aurora · Windows x64 · DX12](aurora.svg)
 
 > **[Absidian переехал на Gitea ↗](https://38.180.3.241/tienne001/Absidian)**
-> Все новые версии и обновления Absidian теперь публикуются там.
+> Gitea остаётся основным сервером проекта. Пока сборка 0.3.3 не появилась там, скачайте её вручную с [GitHub](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3) или [GitLab](https://gitlab.com/kalabuxov.a1/absidian/-/releases/v0.3.3).
 
 [![Поддержать Absidian через Lava](support.svg)](https://app.lava.top/absidian)
 
@@ -13,7 +13,7 @@
 
 Absidian — экспериментальная прослойка между API Xbox и Windows x64. Она переводит графические команды в DirectX 12. В лаунчере **Aurora** можно выбрать ядро, настроить графику и указать папки кэшей.
 
-Актуальная версия — **0.3.1**. [Скачать сборку Windows x64](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.1). Исходного кода движка в этом репозитории нет.
+Актуальная версия — **0.3.3**. [Скачать сборку Windows x64](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3). Исходного кода движка в этом репозитории нет.
 
 ## Как выбрать ядро
 
@@ -25,9 +25,9 @@ Absidian — экспериментальная прослойка между AP
 > [!WARNING]
 > В Aura после Alt+Enter изображение с HDR может потускнеть. Попробуйте оконный режим. В отражениях возможны артефакты, особенно у границ кадра.
 
-## Версия 0.3.1
+## Версия 0.3.3
 
-[Страница релиза v0.3.1](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.1)
+[Страница релиза v0.3.3](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3)
 
 ## Aurora и горячие клавиши
 
