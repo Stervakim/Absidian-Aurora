@@ -2,8 +2,6 @@
 
 > **[Absidian переехал на Gitea ↗](https://38.180.3.241/tienne001/Absidian)**
 > Все новые версии и обновления Absidian теперь публикуются там.
->
-> Релизы: **[0.3.1](https://38.180.3.241/tienne001/Absidian/releases/tag/v0.3.1)** · [0.3.0](https://38.180.3.241/tienne001/Absidian/releases/tag/v0.3.0)
 
 [![Поддержать Absidian через Lava](support.svg)](https://app.lava.top/absidian)
 
