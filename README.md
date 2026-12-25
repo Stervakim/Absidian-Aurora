@@ -1,7 +1,7 @@
 ![Absidian Aurora · Windows x64 · DX12](aurora.svg)
 
 > **[Absidian переехал на Gitea ↗](https://38.180.3.241/tienne001/Absidian)**
-> Gitea остаётся основным сервером проекта. Пока сборка 0.3.3 не появилась там, скачайте её вручную с [GitHub](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3) или [GitLab](https://gitlab.com/kalabuxov.a1/absidian/-/releases/v0.3.3).
+> Gitea остаётся основным сервером проекта. Aurora 0.3.4 лежит на [GitHub](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.4) и [GitLab](https://gitlab.com/kalabuxov.a1/absidian/-/releases/v0.3.4). На Gitea под номером 0.3.4 вышла другая сборка проекта, с отдельным набором правок.
 
 [![Поддержать Absidian через Lava](support.svg)](https://app.lava.top/absidian)
 
@@ -13,10 +13,10 @@
 
 Absidian — экспериментальная прослойка между API Xbox и Windows x64. Она переводит графические команды в DirectX 12. В лаунчере **Aurora** можно выбрать ядро, настроить графику и указать папки кэшей.
 
-Актуальная версия — **0.3.3**. [Скачать сборку Windows x64](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3). Исходного кода движка в этом репозитории нет.
+Актуальная версия — **0.3.4**. [Скачать сборку Windows x64](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.4). Исходного кода движка в этом репозитории нет.
 
 > [!IMPORTANT]
-> **Texture Cache V2 в 0.3.3:** дайте кэшу прогреться, пока счётчик не достигнет **1 000**. До этого возможны визуальные артефакты, особенно на дорогах и при подгрузке мира.
+> **Texture Cache V2:** дайте кэшу прогреться, пока счётчик не достигнет **1 000**. До этого возможны визуальные артефакты, особенно на дорогах и при подгрузке мира.
 
 ## Как выбрать ядро
 
@@ -28,9 +28,14 @@ Absidian — экспериментальная прослойка между AP
 > [!WARNING]
 > В Aura после Alt+Enter изображение с HDR может потускнеть. Попробуйте оконный режим. В отражениях возможны артефакты, особенно у границ кадра.
 
-## Версия 0.3.3
+## Версия 0.3.4
 
-[Страница релиза v0.3.3](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.3)
+- **Меньше фризов при езде.** Кэш распакованных данных больше не переписывает десятки гигабайт на диске.
+- **Новая Aurora:** разделы слева, поиск с любой страницы и пояснения к настройкам.
+- **F10** открывается справа на всю высоту, **F9** остаётся на своём месте.
+- Исправлены загрузка и запуск бенчмарка VIrage.
+
+[Страница релиза v0.3.4](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.4) · [Проверки и замер](https://github.com/Stervakim/Absidian-Aurora/releases/download/v0.3.4/AUDIT-0.3.4.ru.md)
 
 ## Aurora и горячие клавиши
 
