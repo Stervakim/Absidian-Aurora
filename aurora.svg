@@ -47,4 +47,5 @@
 <text x="269" y="183" fill="url(#aurora)" font-size="27" font-weight="700" letter-spacing="21">AURORA</text>
 <text x="1008" y="112" fill="#fff3ef" font-size="56" font-weight="700" text-anchor="end">DX12</text>
 <text x="1008" y="156" fill="#e1cde9" font-size="20" letter-spacing="2" text-anchor="end">WINDOWS x64</text>
+<text x="1008" y="190" fill="url(#aurora)" font-size="22" font-weight="700" letter-spacing="1" text-anchor="end">0.3.6</text>
 </g></g></svg>
