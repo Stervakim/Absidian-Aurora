@@ -24,6 +24,8 @@ The current version is **0.3.6**. [Download the Windows x64 release](https://git
 
 ## Version 0.3.6
 
+A big update: 54 files, about 2,500 new lines, almost five thousand automated tests and many measured runs through downtown Vice City. Thank you to our testers: many of the fixes grew out of your logs and screenshots.
+
 **Picture**
 - No more ragged squares at the edge of spotlights at night.
 - Fewer black dots with Ray Reconstruction: broken pixels take the colour of their neighbours.
@@ -35,14 +37,19 @@ The current version is **0.3.6**. [Download the Windows x64 release](https://git
 - The GPU keeps its clocks up behind menus and black screens, for a limited time.
 - The rain fix no longer spends processor time on needless memory queries.
 
+**Stability**
+- On NVIDIA cards the driver now gives the game 2048 MB for shaders instead of 512. This is meant to prevent the `0x887A0005` crash. Windows asks for administrator rights once, at the first launch of the game.
+
 **Launcher**
 - Updating in place recognises the Aura core of 0.3.2, 0.3.3 and 0.3.4.
 - Coming from 0.3.4, no full shader warm-up is needed unless the driver changed.
-- On NVIDIA cards the driver now gives the game 2048 MB for shaders instead of 512. This is meant to prevent the `0x887A0005` crash. Windows asks for administrator rights once, at the first launch of the game.
 
-The picture and performance changes are in the ordinary Absidian core. The Aura code is unchanged in this version.
+The picture, performance and stability changes are in the ordinary Absidian core. The Aura code is unchanged in this version.
 
 [Release page for v0.3.6](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6) · [Audit (Russian)](https://github.com/Stervakim/Absidian-Aurora/releases/download/v0.3.6/AUDIT-0.3.6.ru.md)
+
+> [!NOTE]
+> The `0x887A0005` crash is still possible, and the fix is still being checked in long sessions. Close RTSS (RivaTuner) when you use frame generation. Choose the DLSS mode in the launcher before you start the game.
 
 ### Updating
 
