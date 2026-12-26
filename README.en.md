@@ -38,6 +38,7 @@ The current version is **0.3.6**. [Download the Windows x64 release](https://git
 **Launcher**
 - Updating in place recognises the Aura core of 0.3.2, 0.3.3 and 0.3.4.
 - Coming from 0.3.4, no full shader warm-up is needed unless the driver changed.
+- On NVIDIA cards the driver now gives the game 2048 MB for shaders instead of 512. This is meant to prevent the `0x887A0005` crash. Windows asks for administrator rights once, at the first launch of the game.
 
 The picture and performance changes are in the ordinary Absidian core. The Aura code is unchanged in this version.
 
