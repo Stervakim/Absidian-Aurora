@@ -24,7 +24,7 @@ The current version is **0.3.6**. [Download the Windows x64 release](https://git
 
 ## Version 0.3.6
 
-A big update: 54 files, about 2,500 new lines, almost five thousand automated tests and many measured runs through downtown Vice City. Thank you to our testers: many of the fixes grew out of your logs and screenshots.
+A big update: 54 files, about 2,500 new lines, almost five thousand automated tests and many measured runs through downtown Vice City. Thank you to everyone who tries the builds and sends logs.
 
 **Picture**
 - No more ragged squares at the edge of spotlights at night.
