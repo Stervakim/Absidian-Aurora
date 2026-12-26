@@ -13,7 +13,7 @@
 
 Absidian — экспериментальная прослойка между API Xbox и Windows x64. Она переводит графические команды в DirectX 12. В лаунчере **Aurora** можно выбрать ядро, настроить графику и указать папки кэшей.
 
-Актуальная версия — **0.3.6**. [Скачать сборку Windows x64](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6). Исходного кода движка в этом репозитории нет.
+Актуальная версия — **0.3.6**. [Скачать сборку Windows x64](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6). Исходный код этой версии лежит в [релизе v0.3.6](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6), файл `Absidian-0.3.6-source-c7376ac.zip`.
 
 ## Как выбрать ядро
 

@@ -10,7 +10,7 @@
 
 Absidian is an experimental compatibility layer between Xbox APIs and Windows x64. It translates graphics commands into DirectX 12. Use the **Aurora** launcher to select a core, adjust graphics settings and choose cache folders.
 
-The current version is **0.3.6**. [Download the Windows x64 release](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6). This repository does not contain the engine source code.
+The current version is **0.3.6**. [Download the Windows x64 release](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6). The source code of this version is in the [v0.3.6 release](https://github.com/Stervakim/Absidian-Aurora/releases/tag/v0.3.6), file `Absidian-0.3.6-source-c7376ac.zip`.
 
 ## Choosing a core
 
